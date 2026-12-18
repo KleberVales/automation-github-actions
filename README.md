@@ -25,4 +25,5 @@
 ## 4.2 Configure workflows to be executed for manual events
 ## 4.3 Configure workflows to be executed for webhook events
 ## 4.4 Repository_dispatch
-## 4.5 Example of a workflow that listens for `repository_dispatch`
+## 4.5 Triggering the event via the API
+ 
