@@ -8,3 +8,4 @@
 ## 2.2 Using workflow automation to reduce development time
 ## 2.3 What is GitHub Actions?
 ## 2.4 Where can you find GitHub Actions?
+## 2.5 Using open-source GitHub Actions functions
