@@ -28,3 +28,6 @@
 ### 4.4.1 Use cases
 ### 4.4.2 Example workflow that listens for repository_dispatch
 ### 4.4.3 Key elements
+### 4.4.4 Triggering the event via the API
+### 4.4.5 Authorization
+### 4.4.6 Example command structure
