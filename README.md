@@ -20,3 +20,5 @@
 ## 3.1 GitHub Actions components
 
 # 4. Set up a GitHub Actions workflow
+
+## 4.1 Configure workflows to be executed for scheduled events
