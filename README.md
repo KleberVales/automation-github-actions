@@ -18,3 +18,5 @@
 # 3. Identify the components of GitHub Actions
 
 ## 3.1 GitHub Actions components
+
+# 4. Set up a GitHub Actions workflow
