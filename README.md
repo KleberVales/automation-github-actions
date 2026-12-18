@@ -10,3 +10,4 @@
 ## 2.4 Where can you find GitHub Actions?
 ## 2.5 Using open-source GitHub Actions functions
 ## 2.6 Types of GitHub Actions
+## 2.7 The anatomy of a GitHub Action
