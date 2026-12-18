@@ -31,3 +31,14 @@
 ### 4.4.4 Triggering the event via the API
 ### 4.4.5 Authorization
 ### 4.4.6 Example command structure
+### 4.4.7 Payload structure
+### 4.4.8 Parameters
+### 4.4.9 Analysis of repository_dispatch parameters
+### 4.4.10 Breakdown of an example payload
+## 4.5 Using conditional keywords
+## 4.6 Disabling and deleting workflows
+## 4.7 Using an organization's workflow template
+## 4.8 Using specific versions of an action
+ 
+
+
