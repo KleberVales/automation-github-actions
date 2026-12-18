@@ -19,11 +19,12 @@
 
 ## 3.1 GitHub Actions components
 
-# 4. Set up a GitHub Actions workflow
+# 4. Configuring a GitHub Actions workflow
 
 ## 4.1 Configure workflows to be executed for scheduled events
 ## 4.2 Configure workflows to be executed for manual events
 ## 4.3 Configure workflows to be executed for webhook events
 ## 4.4 Repository_dispatch
-## 4.5 Triggering the event via the API
- 
+### 4.4.1 Use cases
+### 4.4.2 Example workflow that listens for repository_dispatch
+### 4.4.3 Key elements
