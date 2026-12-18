@@ -7,3 +7,4 @@
 ## 2.1 GitHub reduces the time between idea and deployment
 ## 2.2 Using workflow automation to reduce development time
 ## 2.3 What is GitHub Actions?
+## 2.4 Where can you find GitHub Actions?
