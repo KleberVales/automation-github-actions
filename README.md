@@ -22,3 +22,4 @@
 # 4. Set up a GitHub Actions workflow
 
 ## 4.1 Configure workflows to be executed for scheduled events
+## 4.2 Configure workflows to be executed for manual events
