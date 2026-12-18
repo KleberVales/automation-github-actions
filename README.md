@@ -14,3 +14,5 @@
 ## 2.8 What is a GitHub Actions workflow?
 ## 2.9 Referencing actions in workflows
 ## 2.10 GitHub-hosted runners versus self-hosted runners
+
+# 3. Identify the components of GitHub Actions
