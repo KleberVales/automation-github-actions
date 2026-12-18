@@ -3,3 +3,6 @@
 # 1. Introduction
 
 # 2. How does GitHub Actions automate development tasks?
+
+## 2.1 GitHub reduces the time between idea and deployment
+## 2.2 Using workflow automation to reduce development time
