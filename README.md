@@ -16,3 +16,5 @@
 ## 2.10 GitHub-hosted runners versus self-hosted runners
 
 # 3. Identify the components of GitHub Actions
+
+## 3.1 GitHub Actions components
