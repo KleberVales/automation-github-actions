@@ -76,6 +76,8 @@
 ### Access the workflow logs from the REST API
 ### Identify when to use an installation token from a GitHub app
 
+# 3. Build and deploy applications to Azure by using GitHub Actions
+
  
 
 
