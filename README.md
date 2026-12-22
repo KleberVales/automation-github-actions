@@ -50,6 +50,10 @@
 ###  Customize workflow templates
 
 ## 2.3 Manage and debug workflows in GitHub Actions
+### Identify the event that triggered a workflow
+### What is a workflow trigger?
+### Identify the trigger event
+### Infer the trigger from repository effects
 
  
 
