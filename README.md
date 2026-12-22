@@ -43,10 +43,13 @@
 # 2. Build continuous integration workflows by using GitHub Actions
 
 ## 2.1 Introduction
+
 ## 2.2 How do I use GitHub Actions to create workflows for CI?
-## 2.3 Create a workflow from a template
-## 2.4 Avoid duplication by using reusable workflows
-## 2.5 Customize workflow templates
+###  Create a workflow from a template
+###  Avoid duplication by using reusable workflows
+###  Customize workflow templates
+
+## 2.3 Manage and debug workflows in GitHub Actions
 
  
 
