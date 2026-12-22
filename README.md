@@ -79,6 +79,9 @@
 # 3. Build and deploy applications to Azure by using GitHub Actions
 
 ## 3.1 How do I use GitHub Actions to deploy to Azure?
+## 3.2 Remove artifacts, create status badges, and configure environment protections
+
+
 
  
 
