@@ -61,6 +61,21 @@
 ### Work with artifacts
 ### Automate reviews in GitHub by using workflows
 
+## 2.4 Customize your workflow with environment variables
+### Default environment variables and contexts
+### Contextual information available in a workflow
+### Custom environment variables
+### Set custom environment variables in a workflow
+### Use a default context in a workflow
+
+## 2.5 Cache, share and debug workflows
+### Cache dependencies with the cache action
+### Pass artifact data between jobs
+### Enable step debug logging in a workflow
+### Access the workflow logs in GitHub
+### Access the workflow logs from the REST API
+### Identify when to use an installation token from a GitHub app
+
  
 
 
