@@ -39,6 +39,8 @@
 ## 4.6 Disabling and deleting workflows
 ## 4.7 Using an organization's workflow template
 ## 4.8 Using specific versions of an action
+
+# 2. Build continuous integration workflows by using GitHub Actions
  
 
 
