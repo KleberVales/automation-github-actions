@@ -78,6 +78,8 @@
 
 # 3. Build and deploy applications to Azure by using GitHub Actions
 
+## 3.1 How do I use GitHub Actions to deploy to Azure?
+
  
 
 
