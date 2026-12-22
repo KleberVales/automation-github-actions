@@ -41,6 +41,8 @@
 ### 4.8 Using specific versions of an action
 
 # 2. Build continuous integration workflows by using GitHub Actions
+
+## 2.1 Introduction
  
 
 
