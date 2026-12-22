@@ -44,6 +44,8 @@
 
 ## 2.1 Introduction
 ## 2.2 How do I use GitHub Actions to create workflows for CI?
+## 2.3 Create a workflow from a template
+
  
 
 
