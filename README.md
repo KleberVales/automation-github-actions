@@ -54,6 +54,7 @@
 ### What is a workflow trigger?
 ### Identify the trigger event
 ### Infer the trigger from repository effects
+### Understand a workflow effect by reading its configuration file
 
  
 
