@@ -56,6 +56,10 @@
 ### Infer the trigger from repository effects
 ### Understand a workflow effect by reading its configuration file
 ### Diagnose a failed workflow run
+### Identify how to access workflow logs in GitHub
+### Action logs for the build
+### Work with artifacts
+### Automate reviews in GitHub by using workflows
 
  
 
