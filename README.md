@@ -43,6 +43,7 @@
 # 2. Build continuous integration workflows by using GitHub Actions
 
 ## 2.1 Introduction
+## 2.2 How do I use GitHub Actions to create workflows for CI?
  
 
 
