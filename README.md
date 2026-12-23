@@ -81,6 +81,8 @@
 ## 3.1 How do I use GitHub Actions to deploy to Azure?
 ## 3.2 Remove artifacts, create status badges, and configure environment protections
 
+# 4. Automate GitHub by using GitHub Script
+
 
 
  
