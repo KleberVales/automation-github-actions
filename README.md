@@ -84,6 +84,7 @@
 # 4. Automate GitHub by using GitHub Script
 
 ## 4.1 Introduction
+## 4.2 What is GitHub Script?
 
 
 
